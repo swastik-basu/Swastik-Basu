@@ -16,7 +16,7 @@
 
 ## 01 · About me
 
-I'm a Computer Science undergraduate at **Ramakrishna Mission Vivekananda Centenary College**, affiliated with the West Bengal State University. I'm based in **Kolkata, India**, and I'm interested in the ideas, engineering principles, and problem-solving approaches that make modern software possible.
+I'm a Computer Science undergraduate at **Ramakrishna Mission Vivekananda Centenary College**. I'm based in **Kolkata, India**, and I'm interested in the ideas, engineering principles, and problem-solving approaches that make modern software possible.
 
 My journey in technology is driven by curiosity and a preference for learning through practical work. I enjoy understanding how things operate under the hood: from data structures and algorithms to backend architecture, authentication, databases, and the design decisions behind reliable applications.
 
@@ -109,10 +109,9 @@ I'm always glad to connect with developers, open-source contributors, students, 
 </p>
 
 - **GitHub:** [@swastik-basu](https://github.com/swastik-basu)
-- **LinkedIn:** [Add your LinkedIn profile URL](https://www.linkedin.com/)
-- **Email:** Add an email address that you are comfortable making public.
-- **Portfolio / Website:** Add your personal website if available.
-
+- **LinkedIn:** [Swastik Basu](https://www.linkedin.com/in/swastik-basu-561a092ab/)
+- **Email:** [Work Email](basuswastik.work@gmail.com)
+- **Portfolio / Website:** [Check out my portfolio website](https://swastik-basu.github.io/Portfolio-SwastikBasu)
 ---
 
 <p align="center">
