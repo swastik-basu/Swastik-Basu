@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Swastik — software, open source, artificial intelligence" width="100%" />
+  <img src="header.svg" alt="Swastik — software, open source, artificial intelligence" width="100%" />
 </p>
 
 <h2 align="center">Hello, I'm Swastik.</h2>
