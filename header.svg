@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Swastik — software, open source, artificial intelligence</title>
+  <desc id="desc">A dark minimalist banner with green circuit nodes on the right.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1110"/>
+      <stop offset="1" stop-color="#101b17"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#55d99a" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#55d99a" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="300" rx="18" fill="url(#glow)"/>
+  <text x="72" y="145" fill="#e8f4ee" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="-2">swastik</text>
+  <text x="75" y="194" fill="#55d99a" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="22" font-weight="600">software  ·  open source  ·  artificial intelligence</text>
+  <g stroke="#326d55" stroke-width="2" opacity=".62" fill="none">
+    <path d="M740 75H1110M740 145H1110M740 215H1110"/>
+    <path d="M820 40V260M900 40V260M980 40V260M1060 40V260"/>
+  </g>
+  <g stroke="#55d99a" stroke-width="2">
+    <rect x="800" y="55" width="40" height="40" rx="8" fill="#55d99a" fill-opacity=".85"/>
+    <rect x="880" y="55" width="40" height="40" rx="8" fill="#55d99a" fill-opacity=".25"/>
+    <rect x="960" y="55" width="40" height="40" rx="8" fill="#55d99a" fill-opacity=".72"/>
+    <rect x="1040" y="55" width="40" height="40" rx="8" fill="#12231b"/>
+    <rect x="800" y="125" width="40" height="40" rx="8" fill="#12231b"/>
+    <rect x="880" y="125" width="40" height="40" rx="8" fill="#55d99a" fill-opacity=".8"/>
+    <rect x="960" y="125" width="40" height="40" rx="8" fill="#12231b"/>
+    <rect x="1040" y="125" width="40" height="40" rx="8" fill="#55d99a" fill-opacity=".35"/>
+    <rect x="800" y="195" width="40" height="40" rx="8" fill="#55d99a" fill-opacity=".45"/>
+    <rect x="880" y="195" width="40" height="40" rx="8" fill="#12231b"/>
+    <rect x="960" y="195" width="40" height="40" rx="8" fill="#55d99a" fill-opacity=".85"/>
+    <rect x="1040" y="195" width="40" height="40" rx="8" fill="#12231b"/>
+  </g>
+  <g fill="#8df0bc" opacity=".75">
+    <circle cx="820" cy="75" r="3"/><circle cx="900" cy="145" r="3"/><circle cx="980" cy="215" r="3"/>
+  </g>
+</svg>
